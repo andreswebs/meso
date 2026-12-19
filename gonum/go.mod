@@ -7,5 +7,5 @@ go 1.27.1
 
 require (
 	github.com/andreswebs/meso v0.2.0
-	gonum.org/v1/gonum v0.17.0
+	gonum.org/v1/gonum v0.18.0
 )
